@@ -27,7 +27,8 @@ Keep guessing until you find the right number!
 Make sure you have **Python 3** installed, then run:
 ```bash
 python main.py
+```
 
-
+## 👀 Demo
 ![Gameplay Demo](demo-gameplay.gif)
 enjoy :)
